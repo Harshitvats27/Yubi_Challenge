@@ -1,8 +1,8 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine
 **Candidate Name:** Sakshi Mittal
 **Institution & Roll Identifier:** VIT Bhopal University | 23BCE11231
-**GitHub Repository Link:** <<FILL: https://github.com/USER/yubi-challenge-bond-engine>>
-**Target Commit Hash:** <<FILL: commit SHA>>
+**GitHub Repository Link:** https://github.com/mittalsaks/yubi-challenge-bond-engine
+**Target Commit Hash:** 5f7431c496caf315d12ff5af059987cc60df5f64
 
 ## 1. Problem Definition
 Turn a fixed-rate bond's term sheet plus market data (a yield or clean price, optionally a zero curve and observed demand) into an exact valuation: cash-flow schedule, dirty/clean price, accrued interest, yield, price sensitivity (duration, convexity, DV01, yield elasticity) and price elasticity of demand. It must be deterministic, convention-exact, and scale to whole books.
