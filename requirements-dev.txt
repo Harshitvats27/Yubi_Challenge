@@ -1,0 +1,12 @@
+# Exact pins for local runs (any OS, Python 3.11+). Docker uses the hash-locked requirements.lock.
+numpy==2.2.1
+pytest==8.3.4
+hypothesis==6.122.3
+# Independent reference implementation, used only in tests
+QuantLib==1.36
+# transitive
+attrs==26.1.0
+sortedcontainers==2.4.0
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0

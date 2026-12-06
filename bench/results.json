@@ -1,0 +1,87 @@
+{
+  "n_bonds": 100000,
+  "total_cash_flows": 4217461,
+  "stages": [
+    {
+      "stage": "context build, 1 process",
+      "bonds": 100000,
+      "seconds": 35.852591558,
+      "bonds_per_sec": 2789.1986507649376,
+      "note": "one-off per settlement date"
+    },
+    {
+      "stage": "pack into arrays (once)",
+      "bonds": 100000,
+      "seconds": 0.6619391490000055,
+      "bonds_per_sec": 151071.28827637775,
+      "note": ""
+    },
+    {
+      "stage": "price, scalar loop",
+      "bonds": 20000,
+      "seconds": 0.1384614800000037,
+      "bonds_per_sec": 144444.50543212067,
+      "note": ""
+    },
+    {
+      "stage": "price, vectorized",
+      "bonds": 100000,
+      "seconds": 0.042445845000003146,
+      "bonds_per_sec": 2355943.202449912,
+      "note": ""
+    },
+    {
+      "stage": "risk (dur/conv/DV01), scalar loop",
+      "bonds": 20000,
+      "seconds": 0.2768897750000008,
+      "bonds_per_sec": 72230.90849057154,
+      "note": ""
+    },
+    {
+      "stage": "risk (dur/conv/DV01), vectorized",
+      "bonds": 100000,
+      "seconds": 0.07065697699999873,
+      "bonds_per_sec": 1415288.4010308252,
+      "note": ""
+    },
+    {
+      "stage": "yield solve, scalar loop",
+      "bonds": 5000,
+      "seconds": 0.3850170110000022,
+      "bonds_per_sec": 12986.439188786835,
+      "note": ""
+    },
+    {
+      "stage": "yield solve, vectorized",
+      "bonds": 100000,
+      "seconds": 0.7708793710000066,
+      "bonds_per_sec": 129721.98214394707,
+      "note": "12 lockstep iterations"
+    }
+  ],
+  "accuracy": {
+    "max_price_diff_vs_scalar": 5.684341886080802e-14,
+    "max_yield_roundtrip_err": 2.2065682614424986e-14
+  },
+  "latency_prebuilt_context": {
+    "p50_us": 0.815,
+    "p99_us": 1.7069899999999998,
+    "mean_us": 0.8873763000000001
+  },
+  "latency_from_term_sheet": {
+    "p50_us": 197.81799999999998,
+    "p99_us": 1741.5836499999998,
+    "mean_us": 322.7340025
+  },
+  "speedup": {
+    "price": 16.310369130358158,
+    "yield_solve": 9.98903396521163
+  },
+  "machine": {
+    "python": "3.12.3",
+    "numpy": "2.2.1",
+    "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "cpus": 1
+  }
+}

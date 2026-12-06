@@ -1,0 +1,25 @@
+# Fully pinned, hash-locked dependencies for the Docker image (CPython 3.12, Linux x86_64 + arm64).
+# Every transitive dependency is listed; pip installs with --require-hashes, so a changed or
+# substituted package fails the build instead of silently changing results.
+# Regenerate only deliberately (pip-compile --generate-hashes against requirements-dev.txt, CPython 3.12). Local development uses requirements-dev.txt.
+
+attrs==26.1.0 \
+    --hash=sha256:c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309    # via hypothesis
+hypothesis==6.122.3 \
+    --hash=sha256:f0f57036d3b95b979491602b32c95b6725c3af678cccb6165d8de330857f3c83
+iniconfig==2.3.1 \
+    --hash=sha256:9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7    # via pytest
+numpy==2.2.1 \
+    --hash=sha256:5062dc1a4e32a10dc2b8b13cedd58988261416e811c1dc4dbdea4f57eea61b0d \
+    --hash=sha256:9b1d07b53b78bf84a96898c1bc139ad7f10fda7423f5fd158fd0f47ec5e01ac7
+packaging==26.4 \
+    --hash=sha256:81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2    # via pytest
+pluggy==1.7.0 \
+    --hash=sha256:7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec    # via pytest
+pytest==8.3.4 \
+    --hash=sha256:50e16d954148559c9a74109af1eaf0c945ba2d8f30f0a3d3335edde19788b6f6
+QuantLib==1.36 \
+    --hash=sha256:7bbeb8d0676d2d57793a8f3b0f06bf5bcd989cb8e2d907dc3b74211861256c17 \
+    --hash=sha256:faa9ff3d6a22f9c4c76faf164609949460561229b52606bc010be286803dd750
+sortedcontainers==2.4.0 \
+    --hash=sha256:a163dcaede0f1c021485e957a39245190e74249897e2ae4b2aa38595db237ee0    # via hypothesis
